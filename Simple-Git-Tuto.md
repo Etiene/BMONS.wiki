@@ -22,10 +22,10 @@ Je ne sais pais si tout le monde connais git déjà donc voici quelques instruct
 - Pour enregistrer votre modifications il faut ajouter tous les fichiers que vous voulez enregistrer dans la modification avec le commande "git add". Puis taper "git commit" et enregistrer une message descriptive.
 
 - Attention, ces modifications son gardés dans ton machine et pas encore envoyés au serveur github! 
-Pour obtenir les dernières modifications que quelqu'un a mis sur git github il faut taper ça pour les rattraper.
+Pour obtenir les dernières modifications que quelqu'un a mis sur git github il faut taper ça pour les rattraper:
 
 > git pull
 
-- Pour envoyer tes dernières commits il faut taper
+- Pour envoyer tes dernières commits il faut taper:
 
 > git push
