@@ -1,3 +1,6 @@
 ##  raspberry pi
-* [utilisation](http://blog.idleman.fr/sommaire-raspberry-pi-arduino-domotique-robotique-et-pleins-de-trucs-en-ique/)
+* [tuto utilisation](http://blog.idleman.fr/sommaire-raspberry-pi-arduino-domotique-robotique-et-pleins-de-trucs-en-ique/)
 * [petit comparatif](http://www.randco.fr/actualites/2013/raspberry-pi-vs-arduino/)
+
+## arduino
+* [tuto open classroom](http://fr.openclassrooms.com/sciences/cours/arduino-pour-bien-commencer-en-electronique-et-en-programmation)
