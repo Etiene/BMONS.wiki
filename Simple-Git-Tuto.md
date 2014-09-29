@@ -27,4 +27,5 @@ Pour obtenir les dernières modifications que quelqu'un a mis sur git github il 
 > git pull
 
 - Pour envoyer tes dernières commits il faut taper
+
 > git push
