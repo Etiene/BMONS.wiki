@@ -1,5 +1,5 @@
-<p>Welcome to the BMONS wiki!
+# Welcome to the BMONS wiki!# 
 
-jeudi 25 septembre : 
--etat de l'art
--interview<p>
+## jeudi 25 septembre : ## 
+* -etat de l'art
+* -interview
