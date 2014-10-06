@@ -16,5 +16,5 @@ Objectifs:
 
 Résultats:
 *  2 mails envoyés et mail type rédigé
-* - 
-* - demande de rdv jeudi
+*  
+*  demande de rdv jeudi
