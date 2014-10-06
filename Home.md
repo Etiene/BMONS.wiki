@@ -1,5 +1,10 @@
 # Welcome to the BMONS wiki!
 
+## jeudi 9 octobre : 
+Objectifs : 
+*  continuer les expressions de besoins
+*  voir pour le rendez-vous avec Benoit Clément 
+
 ## lundi 6 octobre : 
 Objectifs:
 *  prise de contact avec des apiculteurs
@@ -8,7 +13,8 @@ Objectifs:
 
 Résultats:
 *  2 mails envoyés et mail type rédigé
-*  
+*  Début du fast
+*  Début du tableau des exigences (trois fonctions)
 *  demande de rdv jeudi
 
 ## lundi 29 septembre : 
