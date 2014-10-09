@@ -3,7 +3,7 @@
 ## jeudi 9 octobre : 
 Objectifs : 
 *  continuer les expressions de besoins
-*  voir pour le rendez-vous avec Benoit Clément 
+*  rendez-vous avec Benoit Clément à 9h00
 
 ## lundi 6 octobre : 
 Objectifs:
