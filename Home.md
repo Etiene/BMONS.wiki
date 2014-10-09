@@ -7,9 +7,9 @@ Objectifs :
 *  prise de contact avec des apiculteurs
 
 Résultats:
-*
+*   
 *  meilleure comprehension de l'organisation du travail en IS
-*
+*   
 
 ## lundi 6 octobre : 
 Objectifs:
