@@ -14,7 +14,7 @@ Objectifs :
 *  prise de contact avec des apiculteurs
 
 Résultats:
-*   
+*  plus de 30 exigences definies
 *  meilleure comprehension de l'organisation du travail en IS, 2 contacts potentiels supplémentaires
 *  reponse positive de M Singhoff
 
