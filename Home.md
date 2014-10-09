@@ -9,7 +9,7 @@ Objectifs :
 Résultats:
 *   
 *  meilleure comprehension de l'organisation du travail en IS
-*  message envoye a M Singhoff
+*  reponse positive de M Singhoff
 
 ## lundi 6 octobre : 
 Objectifs:
