@@ -8,7 +8,7 @@ Objectifs :
 
 Résultats:
 *   
-*  meilleure comprehension de l'organisation du travail en IS
+*  meilleure comprehension de l'organisation du travail en IS, 2 contacts potentiels supplémentaires
 *  reponse positive de M Singhoff
 
 ## lundi 6 octobre : 
