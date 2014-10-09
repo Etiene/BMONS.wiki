@@ -4,6 +4,7 @@
 Objectifs : 
 *  continuer les expressions de besoins
 *  rendez-vous avec Benoit Clément à 9h00
+*   prise de contact avec des apiculteurs
 
 ## lundi 6 octobre : 
 Objectifs:
