@@ -8,7 +8,7 @@ Objectifs :
 
 ## mardi 14 octobre : 
  
-Répondre à M Singhoff !!!!
+Rendez vous à 12h45 avec M F. Singhoff !!!!****
 
 ## jeudi 9 octobre : 
 Objectifs : 
