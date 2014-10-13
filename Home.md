@@ -1,12 +1,12 @@
 # Welcome to the BMONS wiki!
 
-## d'ici au 3 novembre:
+### d'ici au 3 novembre:
 Objectifs : 
 *  avoir une premiere version d'exigences a soumettre aux apiculteurs
 *  specifier les caractéristiques des capteurs et autres
 *  
 
-## mardi 14 octobre : 
+### mardi 14 octobre : 
  
  **Rendez vous à 12h45 avec M F. Singhoff !!!!**
 
