@@ -8,7 +8,7 @@ Objectifs :
 
 ## mardi 14 octobre : 
  
- <span style="color:#fb4141">**Rendez vous à 12h45 avec M F. Singhoff !!!!**</span>
+ <span style="color:#fb4141">Rendez vous à 12h45 avec M F. Singhoff !!!!</span>
 
 ## jeudi 9 octobre : 
 Objectifs : 
