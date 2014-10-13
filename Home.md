@@ -6,9 +6,9 @@ Objectifs :
 *  specifier les caractéristiques des capteurs et autres
 *  
 
-## jeudi 16 octobre : 
+## mardi 14 octobre : 
  
-Rencontre avec M Singhoff ? (petits gateaux)
+Répondre à M Singhoff !!!!
 
 ## jeudi 9 octobre : 
 Objectifs : 
