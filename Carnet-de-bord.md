@@ -1,4 +1,3 @@
-
 ### d'ici au 3 novembre:
 Objectifs : 
 *  avoir une premiere version d'exigences a soumettre aux apiculteurs
