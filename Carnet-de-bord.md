@@ -5,9 +5,9 @@ Objectifs :
 *  compte rendu de l'entretient avec Singhoff
 
 Résultats : 
-*
-*
-*
+* 
+* 
+* 
 
 ### mardi 14 octobre : 
  
