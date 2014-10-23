@@ -1,8 +1,13 @@
-### d'ici au 3 novembre:
+### jeudi 23 octobre:
 Objectifs : 
-*  avoir une premiere version d'exigences a soumettre aux apiculteurs
-*  specifier les caractéristiques des capteurs et autres
-*  
+*  finir exigences et les envoyer à B. Clément et F. Singhoff
+*  préparer tests de capteurs (mesure de température sous de la cire,..)
+*  compte rendu de l'entretient avec Singhoff
+
+Résultats : 
+*
+*
+*
 
 ### mardi 14 octobre : 
  
