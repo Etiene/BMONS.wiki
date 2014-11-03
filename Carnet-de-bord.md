@@ -14,11 +14,12 @@ Résultats :
 Objectifs : 
 * Relire les exigences et les envoyer
 * préparer tests de capteurs (mesure de température sous de la cire,..)
-* commencer le diagramme pieuvre
+* avancer dans l'IS (diagramme pieuvre, FAST, ...)
 
 Résultats : 
 * exigences envoyées à F. Singhoff et B. Clément
 * protocole écrit, reste à trouver le matériel
+* diagramme pieuvre
 
 
 
