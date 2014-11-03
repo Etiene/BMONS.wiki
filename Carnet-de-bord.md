@@ -1,8 +1,8 @@
 ### jeudi 6 novembre : 
 Objestifs : 
-* 
-* 
-* 
+* commencer le rapport d'avancement
+* avancer dans l'IS (approche Bottom-Up, approche Top-down,FAST,spécification des données, spécification des comportements, architecture fonctionnelle)
+* savoir quand on réalise le test sur les capteurs de température
 
 Résultats : 
 * 
