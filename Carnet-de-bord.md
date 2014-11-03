@@ -1,3 +1,26 @@
+### jeudi 6 novembre : 
+Objestifs : 
+* 
+* 
+* 
+
+Résultats : 
+* 
+* 
+* 
+
+
+### lundi 3 novembre: 
+Objectifs : 
+* Relire les exigences et les envoyer
+* préparer tests de capteurs (mesure de température sous de la cire,..)
+
+Résultats : 
+* 
+* 
+
+
+
 ### jeudi 23 octobre:
 Objectifs : 
 *  finir exigences et les envoyer à B. Clément et F. Singhoff
@@ -5,9 +28,9 @@ Objectifs :
 *  compte rendu de l'entretient avec Singhoff
 
 Résultats : 
-* 
-* 
-* 
+* exigences "finies" a relire
+* pas fait
+* Ok
 
 ### mardi 14 octobre : 
  
