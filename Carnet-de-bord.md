@@ -17,7 +17,7 @@ Objectifs :
 
 Résultats : 
 * Formulation du projet rédigée (à relire)
-* spécification des données, spécification des comportements, FAST commencés (bien avancés)
+* spécification des données, spécification des comportements, FAST bien avancés: a relire, a relire, commencés 50%)
 * 
 
 
