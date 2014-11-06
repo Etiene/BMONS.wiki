@@ -5,8 +5,8 @@ Objestifs :
 * savoir quand on réalise le test sur les capteurs de température
 
 Résultats : 
-* 
-* 
+* Formulation du projet rédigée (à relire)
+* spécification des données, spécification des comportements, FAST commencés (bien avancés)
 * 
 
 
