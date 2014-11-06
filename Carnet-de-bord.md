@@ -1,5 +1,16 @@
+### jeudi 13 novembre : 
+Objectifs : 
+* continuer le rapport d'avancement 
+* continuer l'IS
+* test de capteur de température ?
+
+Résultats:
+* 
+* 
+* 
+
 ### jeudi 6 novembre : 
-Objestifs : 
+Objectifs : 
 * commencer le rapport d'avancement
 * avancer dans l'IS (approche Bottom-Up, approche Top-down,FAST,spécification des données, spécification des comportements, architecture fonctionnelle)
 * savoir quand on réalise le test sur les capteurs de température
