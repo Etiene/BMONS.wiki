@@ -7,3 +7,6 @@
 
 ## abeilles
 * [liste publique de profils en twitter sur les abeilles](https://twitter.com/etiene_d/lists/abeilles-bees-bmons)
+
+## sms
+* [petit tuto qui explique la communication par sms avec un serveur](http://www.evola.fr/serveur-sms-envoi.php)
