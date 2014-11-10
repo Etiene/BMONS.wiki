@@ -10,3 +10,9 @@
 
 ## sms
 * [petit tuto qui explique la communication par sms avec un serveur](http://www.evola.fr/serveur-sms-envoi.php)
+
+## Composants possibles
+* [thermistance (0.95€)](http://www.conrad.fr/ce/fr/product/557288/Thermistance-NTC-boitier-Goutte-Radial-1-k-sortie-fil-de-cuivre-maill-1-pcs-TTS2B102F3923RY?ref=searchDetail)
+* [Capteur d'humidité (4.10€)](http://www.conrad.fr/ce/fr/product/183324/Capteur-dhumidit-20-95-RH-0-60-C-refGY-HR002?ref=searchDetail)
+* [micro (1.80€)](http://www.conrad.fr/ce/fr/overview/0235010/Capsule-micro)
+* [Tilt sensor ($2.95)](https://www.sparkfun.com/products/10313)
