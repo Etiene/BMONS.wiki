@@ -19,4 +19,4 @@
 * [shield gsm (73.69€)](http://fr.farnell.com/arduino/a000043/shield-arduino-gsm-integrated-antenne/dp/2305925?Ntt=gsm+shield+arduino)
 
 ## Son
-[apidictor](http://www.beesource.com/build-it-yourself/apidictor/)
+* [apidictor](http://www.beesource.com/build-it-yourself/apidictor/)
