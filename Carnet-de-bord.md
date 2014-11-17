@@ -1,13 +1,26 @@
-### jeudi 13 novembre : 
+### lundi 17 novembre : 
 Objectifs : 
-* continuer le rapport d'avancement 
-* continuer l'IS
-* test de capteur de température ?
+* envoyer nos avancements en IS à B. Clément et O. Reynet
+* architecture fonctionnelle
+* rapport d'avancement (état de l'art, spécification des comportements)
+* améliorer le FAST (serveur)
 
 Résultats:
 * 
 * 
 * 
+
+
+### jeudi 13 novembre : 
+Objectifs : 
+* continuer le rapport d'avancement 
+* continuer l'IS
+* recherche matériel à commander
+
+Résultats:
+* non
+* IS bien avancé (FAST,spécification des données, spécification des comportements,..)
+* matériel en partie trouvé
 
 ### jeudi 6 novembre : 
 Objectifs : 
