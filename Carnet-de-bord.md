@@ -7,7 +7,7 @@ Objectifs :
 
 Résultats:
 *  
-*  
+*  thermistance et arduino utilisés pour la première foi
 *  mail envoyé, en attente de réponse
 * 
 
