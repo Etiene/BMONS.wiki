@@ -6,10 +6,10 @@ Objectifs :
 * rapport (état de l'art, relecture de ce qui a déjà été fait) 
 
 Résultats:
-*  
+*  FAST amélioré
 *  thermistance et arduino utilisés pour la première foi
 *  mail envoyé, en attente de réponse
-* 
+*  relecture faite
 
 ### lundi 17 novembre : 
 Objectifs : 
