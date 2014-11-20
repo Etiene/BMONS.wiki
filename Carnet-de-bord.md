@@ -2,13 +2,13 @@
 Objectifs : 
 * améliorer le FAST (serveur)
 * première prise en main de capteurs (club robotique)
-* demande de pret d'une ruche et relance IS à F. Singhoff
+* demande de prêt d'une ruche et relance IS à F. Singhoff
 * rapport (état de l'art, relecture de ce qui a déjà été fait) 
 
 Résultats:
 *  
 *  
-*  
+*  mail envoyé, en attente de réponse
 * 
 
 ### lundi 17 novembre : 
