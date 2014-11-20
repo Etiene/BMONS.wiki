@@ -1,3 +1,16 @@
+### jeudi 20 novembre : 
+Objectifs : 
+* améliorer le FAST (serveur)
+* première prise en main de capteurs (club robotique)
+* demande de pret d'une ruche et relance IS à F. Singhoff
+* rapport (état de l'art, relecture de ce qui a déjà été fait) 
+
+Résultats:
+*  
+*  
+*  
+* 
+
 ### lundi 17 novembre : 
 Objectifs : 
 * envoyer nos avancements en IS à B. Clément et O. Reynet
@@ -6,9 +19,10 @@ Objectifs :
 * améliorer le FAST (serveur)
 
 Résultats:
-* 
-* 
-* 
+* En attente d'une réponse de B. Clément
+* première version architecture fonctionnelle faite
+* rapport (spécification) à relire
+* pas encore
 
 
 ### jeudi 13 novembre : 
