@@ -1,12 +1,13 @@
 ### jeudi 20 novembre : 
+
 Objectifs : 
-* améliorer le FAST (serveur)
+* refaire le FAST et ajouter les informations du serveur
 * première prise en main de capteurs (club robotique)
 * demande de prêt d'une ruche et relance IS à F. Singhoff
 * rapport (état de l'art, relecture de ce qui a déjà été fait) 
 
 Résultats:
-*  FAST amélioré
+*  première version du nouveau FAST ajouté sur le repo et l'outlook drive
 *  thermistance et arduino utilisés pour la première foi
 *  mail envoyé, en attente de réponse
 *  relecture faite
