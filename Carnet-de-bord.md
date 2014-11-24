@@ -1,3 +1,21 @@
+### jeudi 24 novembre : 
+
+Objectifs : 
+* architecture fonctionnelle v2
+* prise en main des capteurs
+* rapport (état de l'art)
+* comm avec entreprise
+* UML données
+* info arduino 
+
+Résultats:
+* 
+* 
+* 
+* 
+* 
+* 
+
 ### jeudi 20 novembre : 
 
 Objectifs : 
