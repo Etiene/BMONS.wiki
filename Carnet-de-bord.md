@@ -2,14 +2,12 @@
 
 Objectifs : 
 * architecture fonctionnelle v2
-* prise en main des capteurs
+* prise en main des capteurs et ardiuno
 * rapport (état de l'art)
 * comm avec entreprise
-* UML données
-* info arduino 
+* UML données 
 
 Résultats:
-* 
 * 
 * 
 * 
