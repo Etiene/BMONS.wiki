@@ -11,8 +11,8 @@ Résultats:
 * 
 * 
 * 
-* 
-* 
+* Répondu l'email de Cityzen Data
+* Rédigé le premier brouillon du UML
 
 ### jeudi 20 novembre : 
 
