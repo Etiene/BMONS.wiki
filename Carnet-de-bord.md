@@ -4,13 +4,13 @@ Objectifs :
 * architecture fonctionnelle v2
 * prise en main des capteurs et ardiuno
 * rapport (état de l'art)
-* comm avec entreprise
+* Citizen data
 * UML données 
 
 Résultats:
+* architecture fonctionnelle v2 faite
 * 
-* 
-* 
+* première version de l'état de l'art, a compléter, corriger...
 * Répondu l'email de Cityzen Data
 * Rédigé le premier brouillon du UML
 
