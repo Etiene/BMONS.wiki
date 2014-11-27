@@ -25,9 +25,9 @@ Objectifs :
 * diagramme de séquences
 
 Résultats:
-* 
-* 
-* 
+* relevé de température et résistance du capteur de pression (intensité diode en fonction de pression)
+* rapport Latex mis en forme
+* diagramme cas d'utilisation commencé
 
 
 ### lundi 24 novembre : 
