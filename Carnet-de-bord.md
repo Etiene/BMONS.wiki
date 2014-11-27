@@ -1,3 +1,21 @@
+### jeudi 11 décembre:
+Objectifs:
+* Rendez-vous avec F. Singhoff 9h00
+
+Résultats:
+* 
+
+### lundi 01 décembre : 
+
+Objectifs : 
+* 
+* 
+* 
+
+Résultats:
+* 
+* 
+* 
 
 ### jeudi 27 novembre : 
 
