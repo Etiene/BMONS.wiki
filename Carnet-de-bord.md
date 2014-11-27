@@ -20,9 +20,9 @@ Résultats:
 ### jeudi 27 novembre : 
 
 Objectifs : 
-* 
-* 
-* 
+* prise en main des capteurs et arduino
+* avancer le rapport (état de l'art, dossier fonctionnel) 
+* diagramme de séquences
 
 Résultats:
 * 
