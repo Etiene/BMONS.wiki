@@ -41,7 +41,7 @@ Objectifs :
 
 Résultats:
 * architecture fonctionnelle v2 faite
-* 
+* utilisation d'une thermoresistance et du code associé
 * première version de l'état de l'art, a compléter, corriger...
 * Répondu l'email de Cityzen Data
 * Rédigé le premier brouillon du UML
