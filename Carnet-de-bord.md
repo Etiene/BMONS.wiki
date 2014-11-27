@@ -1,4 +1,18 @@
-### jeudi 24 novembre : 
+
+### jeudi 27 novembre : 
+
+Objectifs : 
+* 
+* 
+* 
+
+Résultats:
+* 
+* 
+* 
+
+
+### lundi 24 novembre : 
 
 Objectifs : 
 * architecture fonctionnelle v2
