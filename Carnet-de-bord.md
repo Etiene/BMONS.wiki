@@ -34,7 +34,7 @@ Résultats:
 
 Objectifs : 
 * architecture fonctionnelle v2
-* prise en main des capteurs et ardiuno
+* prise en main des capteurs et arduino
 * rapport (état de l'art)
 * Citizen data
 * UML données 
