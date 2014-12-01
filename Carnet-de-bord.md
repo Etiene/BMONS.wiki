@@ -3,7 +3,9 @@ Objectifs:
 * Rendez-vous avec F. Singhoff 9h00
 
 Résultats:
-* 
+*  
+
+
 ### vendredi 05 décembre : 
 
 Objectifs : 
