@@ -34,7 +34,7 @@ Pour obtenir les dernières modifications que quelqu'un a mis sur git github il 
 -Synchroniser le projet local et le projet sur le github
 
 > git pull origin
--Ici le "origin" est un variable du service qui contient le "url", dans notre cas est "https://github.com/Etiene/BMONS"
+-Ici le "origin" est un variable du serveur qui contient le "url", dans notre cas est "https://github.com/Etiene/BMONS"
 
 -Si tu veux changer le nom qui peut-être plus claire, c'est aussi facile à faire.
 
