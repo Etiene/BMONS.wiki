@@ -62,7 +62,7 @@ Pour obtenir les dernières modifications que quelqu'un a mis sur git github il 
                                  
   == (équivalent) > git pull nom 
 
-Attention! Des fois, > git pull       négliger des erreurs, c'est mieux d'utiliser git fetch + git merge
+Attention! Des fois, " > git pull "    négliger des erreurs, c'est mieux d'utiliser git fetch + git merge
 
  Sychroniser (de local à github)
 
