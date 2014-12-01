@@ -4,13 +4,37 @@ Objectifs:
 
 Résultats:
 * 
-
-### lundi 01 décembre : 
+### vendredi 05 décembre : 
 
 Objectifs : 
 * 
 * 
 * 
+
+Résultats:
+* 
+* 
+* 
+
+### jeudi 04 décembre : 
+
+Objectifs : 
+* 
+* 
+* 
+
+Résultats:
+* 
+* 
+* 
+
+
+### lundi 01 décembre : 
+
+Objectifs : 
+* retour sur l'IS ?
+* rapport(état de l'art et suite)
+* diagramme de séquence
 
 Résultats:
 * 
