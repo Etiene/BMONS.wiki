@@ -28,8 +28,8 @@ Objectifs :
 
 Résultats:
 * Quelques modifications du rapport 
+* diagrammes de séquence de recupererMemoireFlash,analyserInformation,avertirOperationRuche,IdentificationCompte et ConfigurerAlerte
 * Amélioration de l'analyse fonctionnelle
-* 
 * Ajouté des nouvelles entités au UML
 
 
