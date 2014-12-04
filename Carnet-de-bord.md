@@ -22,7 +22,7 @@ Résultats:
 
 Objectifs : 
 * Relire l'état de l'art et voir si ça manque quelque chose
-* Diagramme de sequence
+* Diagrammes de sequence
 * 
 * 
 
