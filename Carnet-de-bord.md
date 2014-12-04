@@ -39,8 +39,8 @@ Objectifs :
 * diagramme de séquence
 
 Résultats:
-* 
-* 
+* non...
+* insertion d'image et references
 * 
 
 ### jeudi 27 novembre : 
