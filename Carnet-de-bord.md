@@ -23,7 +23,7 @@ Résultats:
 Objectifs : 
 * Relire l'état de l'art et voir si ça manque quelque chose
 * Diagrammes de sequence
-* 
+* Ajout d'image sur rapport et avancer dossier fonctionnel
 * 
 
 Résultats:
