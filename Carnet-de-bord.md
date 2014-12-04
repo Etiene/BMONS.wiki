@@ -21,7 +21,8 @@ Résultats:
 ### jeudi 04 décembre : 
 
 Objectifs : 
-* 
+* Relire l'état de l'art et voir si ça manque quelque chose
+* Diagramme de sequence
 * 
 * 
 
