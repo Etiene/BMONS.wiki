@@ -27,8 +27,8 @@ Objectifs :
 * Améliorer l'UML
 
 Résultats:
-* Quelques modifications qu rapport 
-* 
+* Quelques modifications du rapport 
+* Amélioration de l'analyse fonctionnelle
 * 
 * Ajouté des nouvelles entités au UML
 
