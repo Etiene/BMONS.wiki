@@ -21,15 +21,16 @@ Résultats:
 ### jeudi 04 décembre : 
 
 Objectifs : 
-* Relire l'état de l'art et voir si ça manque quelque chose
+* Relire le rapport l'état de l'art et voir si ça manque quelque chose
 * Diagrammes de sequence
 * Ajout d'image sur rapport et avancer dossier fonctionnel (Top down, bottom up)
-* 
+* Améliorer l'UML
 
 Résultats:
+* Quelques modifications qu rapport 
 * 
 * 
-* 
+* Ajouté des nouvelles entités au UML
 
 
 ### lundi 01 décembre : 
