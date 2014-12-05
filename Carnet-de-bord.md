@@ -11,7 +11,7 @@ Résultats:
 Objectifs : 
 * Compléter le rapport (partie ingénerie des exigences)
 * Terminer le diagramme de flux des données
-* 
+* Faire quelques modifications dans le rapport
 
 Résultats:
 * 
