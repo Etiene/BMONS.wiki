@@ -12,11 +12,15 @@ Objectifs :
 * Compléter le rapport (partie ingénerie des exigences)
 * Terminer le diagramme de flux des données
 * Faire quelques modifications dans le rapport
+* Organizing repository
+* Updating UML
 
 Résultats:
 * 
 * 
 * 
+* Repository organized
+* UML updated
 
 ### jeudi 04 décembre : 
 
