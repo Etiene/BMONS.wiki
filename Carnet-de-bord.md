@@ -18,7 +18,7 @@ Objectifs :
 Résultats:
 * 
 * 
-* 
+* Rapport modifié
 * Repository organized
 * UML updated
 
