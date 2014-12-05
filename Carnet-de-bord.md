@@ -9,8 +9,8 @@ Résultats:
 ### vendredi 05 décembre : 
 
 Objectifs : 
-* 
-* 
+* Compléter le rapport (partie ingénerie des exigences)
+* Terminer le diagramme de flux des données
 * 
 
 Résultats:
