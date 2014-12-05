@@ -14,6 +14,7 @@ Objectifs :
 * Faire quelques modifications dans le rapport
 * Organizing repository
 * Updating UML
+* Ajouter le modèle de donnés au rapport
 
 Résultats:
 * 
@@ -21,6 +22,7 @@ Résultats:
 * Rapport modifié
 * Repository organized
 * UML updated
+* Modèle ajouté
 
 ### jeudi 04 décembre : 
 
