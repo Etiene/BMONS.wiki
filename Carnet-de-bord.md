@@ -5,6 +5,7 @@ Objectifs:
 * Bibliographie Latex 
 * Modifications des exigences (cf jeudi 11)
 * Compléter l'Etat de l'art avec les capteurs
+* Compléter le diagramme de séquence 
 
 Résultats:
 * Analyse fonctionnelle réorganisé
@@ -12,6 +13,7 @@ Résultats:
 * Latex reorganizé
 * 
 * 
+* Refaire sous StarUML
 
 
 ### jeudi 11 décembre:
