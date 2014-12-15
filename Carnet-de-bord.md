@@ -3,11 +3,13 @@ Objectifs:
 * Réorganiser l'analyse fonctionnelle
 * Diagramme GANTT
 * Bibliographie Latex 
-*
-*
+* 
+* 
 
 Résultats:
 * 
+* 
+* Latex reorganizé
 * 
 * 
 
