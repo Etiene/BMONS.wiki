@@ -4,10 +4,10 @@ Objectifs:
 * Diagramme GANTT et WBS
 * Bibliographie Latex 
 * Modifications des exigences (cf jeudi 11)
-* 
+* Compléter l'Etat de l'art avec les capteurs
 
 Résultats:
-* 
+* Analyse fonctionnelle réorganisé
 * 
 * Latex reorganizé
 * 
