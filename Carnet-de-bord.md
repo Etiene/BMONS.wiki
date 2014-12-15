@@ -3,7 +3,7 @@ Objectifs:
 * Réorganiser l'analyse fonctionnelle
 * Diagramme GANTT
 * Bibliographie Latex 
-* 
+* Modifications des exigences (cf jeudi 11)
 * 
 
 Résultats:
