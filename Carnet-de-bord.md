@@ -1,7 +1,7 @@
 ### lundi 15 décembre:
 Objectifs:
 * Réorganiser l'analyse fonctionnelle
-* Commencer l'architecture physique serveur
+* Commencer l'architecture physique serveur et rechercher sur WBS et GANTT
 * Bibliographie Latex 
 * Modifications des exigences (cf jeudi 11)
 * Compléter l'Etat de l'art avec les capteurs
