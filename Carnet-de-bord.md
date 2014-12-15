@@ -11,7 +11,7 @@ Résultats:
 * Analyse fonctionnelle réorganisé
 * 
 * Latex reorganizé
-* 
+* Exigences utilisateurs écrites
 * 
 * Refaire sous StarUML
 
