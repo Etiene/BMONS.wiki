@@ -1,6 +1,6 @@
 ### lundi 15 décembre:
 Objectifs:
-* 
+* Réorganiser l'analyse fonctionnelle
 * 
 *  
 
