@@ -1,7 +1,7 @@
 ### lundi 15 décembre:
 Objectifs:
 * Réorganiser l'analyse fonctionnelle
-* Diagramme GANTT
+* Diagramme GANTT et WBS
 * Bibliographie Latex 
 * Modifications des exigences (cf jeudi 11)
 * 
