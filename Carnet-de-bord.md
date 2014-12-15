@@ -3,7 +3,7 @@ Objectifs:
 * Rendez-vous avec F. Singhoff 9h00
 
 Résultats:
-*  
+*  points à refaire en IS, idée de cadre mobile, ruche a disposition
 
 
 ### vendredi 05 décembre : 
