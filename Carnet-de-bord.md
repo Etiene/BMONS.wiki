@@ -1,3 +1,10 @@
+### jeudi 18 décembre:
+Objectifs:
+* Choix arduino et shield GSM GPRS
+
+Résultats:
+* arduino mega
+
 ### lundi 15 décembre:
 Objectifs:
 * Réorganiser l'analyse fonctionnelle
