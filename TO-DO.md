@@ -1,7 +1,6 @@
 ## À Faire
  
 * Rapport, etat de l'art, [nicolas]
-* Rapport, bottom up, [alice]
 * Rapport, specif comportement, [??]
 * Rapport, archi physique (description), [??]
 * Rapport, outils pour les echanges, [benoit]
@@ -17,4 +16,4 @@
 
 
 ## Fait
-* Task, Member who did it, Date/Time when done
+* Rapport, bottom up, [alice],05/01/15
