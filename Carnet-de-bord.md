@@ -1,3 +1,10 @@
+### lundi 5 janvier:
+Objectifs: 
+* 
+
+Résultats: 
+* 
+
 ### jeudi 18 décembre:
 Objectifs:
 * Choix arduino et shield GSM GPRS
