@@ -8,10 +8,10 @@ Résultats:
 
 ### lundi 5 janvier:
 Objectifs: 
-* 
+* WBS
 
 Résultats: 
-* 
+* WBS
 
 ### jeudi 18 décembre:
 Objectifs:
