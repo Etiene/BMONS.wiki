@@ -1,3 +1,11 @@
+
+### jeudi 8 janvier:
+Objectifs: 
+* Ateliers techniques
+
+Résultats: 
+* 
+
 ### lundi 5 janvier:
 Objectifs: 
 * 
