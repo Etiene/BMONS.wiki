@@ -2,9 +2,10 @@
 ### jeudi 8 janvier:
 Objectifs: 
 * Ateliers techniques
+* GANTT
 
 Résultats: 
-* 
+* GANTT
 
 ### lundi 5 janvier:
 Objectifs: 
