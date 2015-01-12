@@ -1,13 +1,11 @@
 ## À Faire
  
-* Rapport, etat de l'art, [nicolas]
+* Rapport, Remerciements,[nicolas]
+* Rapport, Foctions métiers, [nicolas]
 * Rapport, specif comportement, [??]
-* Rapport, archi physique (description), [??]
-* Rapport, outils pour les echanges, [benoit]
-* Rapport, methode de travail, [benoit]  
-* Rapport, repartitions des taches dans le temps, [??]
-* Rapport, choix et justif, [capteur nicolas, arduino++ alice]
-* Rapport, résultats et analyse, [??]
+* Rapport, archi physique (description), [alice]
+* Rapport, choix et justif, [arduino et physique alice]
+* Rapport, résultats et analyse, [nicolas]
 * Rapport, conclusion, [??]
 
 
@@ -17,3 +15,8 @@
 
 ## Fait
 * Rapport, bottom up, [alice],05/01/15
+* Rapport, etat de l'art, [nicolas],08/01/15
+* Rapport, outils pour les echanges, [benoit],08/01/15
+* Rapport, methode de travail, [benoit],08/01/15
+* Rapport, choix et justif, [capteur nicolas],08/01/15
+* Rapport, repartitions des taches dans le temps, [etiene],08/01/15
