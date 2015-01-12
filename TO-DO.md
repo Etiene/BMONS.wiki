@@ -5,7 +5,6 @@
 * Rapport, Foctions métiers, [nicolas]
 * Rapport, specif comportement, [??]
 * Rapport, archi physique (description), [alice]
-* Rapport, choix et justif, [arduino et physique alice]
 * Rapport, résultats et analyse, [nicolas]
 * Rapport, conclusion, [??]
 
@@ -21,3 +20,4 @@
 * Rapport, methode de travail, [benoit],08/01/15
 * Rapport, choix et justif, [capteur nicolas],08/01/15
 * Rapport, repartitions des taches dans le temps, [etiene],08/01/15
+* Rapport, choix et justif, [arduino et physique alice],12/01/15
