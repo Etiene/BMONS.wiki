@@ -47,12 +47,17 @@ Compte rendu de la réunion de lancement
 ### mardi 27 janvier:
 Objectifs: 
 * Réunion de lancement
-* Rapport de réunion
+* Rapport de réunion de lancement
+* Réunion encadrant
+* Rapport de réunion encadrant
+* Creation machine Bmons virtuelle et script installation
 
 Résultats: 
+* Réunion Ok
+* Rapport écrit
+* Réunion Ok
 * 
-
-
+* 
 ___________________________________________________________________________________________
 ___________________________________________________________________________________________
 
