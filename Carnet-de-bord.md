@@ -1,12 +1,18 @@
+### Livrable: 2 février 8h00
+Compte rendu réunion de lancement
+
 ### mardi 27 janvier:
 Objectifs: 
-* 
+* Réunion de lancement
+* Rapport de réunion
 
 Résultats: 
 * 
 
 
 ___________________________________________________________________________________________
+___________________________________________________________________________________________
+
 ### jeudi 8 janvier:
 Objectifs: 
 * Ateliers techniques
