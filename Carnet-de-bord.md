@@ -1,6 +1,28 @@
-### <span style="color:#fb4141">Livrable: 2 février 8h00</span>
-<span style="color:#fb4141">Livrable: 2 février 8h00</span>
-Compte rendu réunion de lancement
+### !!!!!!!!!!!!!!  Livrable: 26 mai 13h00 !!!!!!!!!!!!!!!!!!!
+Mahara + Poster
+
+### !!!!!!!!!!!!!!  Livrable: 22 mai 13h00 !!!!!!!!!!!!!!!!!!!
+Rapport final
+
+### !!!!!!!!!!!!!!  Livrable: 7 mai 13h00 !!!!!!!!!!!!!!!!!!!
+Plan de validation fonctionnelle
+
+### !!!!!!!!!!!!!!  Livrable: 30 avril 13h00 !!!!!!!!!!!!!!!!!!!
+Compte rendu de la 3ème réunion avec les encadrants
+
+### !!!!!!!!!!!!!!  Livrable: 27 mars 13h00 !!!!!!!!!!!!!!!!!!!
+Compte rendu de la 2ème réunion avec les encadrants
+
+### !!!!!!!!!!!!!!  Livrable: 27 février 13h00 !!!!!!!!!!!!!!!!!!!
+Plan de validation fonctionnelle (ébauche)
+
+
+### !!!!!!!!!!!!!!  Livrable: 9 février 8h00 !!!!!!!!!!!!!!!!!!!
+Compte rendu de la réunion avec les encadrants
+
+### !!!!!!!!!!!!!!  Livrable: 2 février 8h00 !!!!!!!!!!!!!!!!!!!
+Compte rendu de la réunion de lancement
+
 
 ### mardi 27 janvier:
 Objectifs: 
