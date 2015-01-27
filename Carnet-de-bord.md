@@ -16,9 +16,29 @@ Compte rendu de la 2ème réunion avec les encadrants
 ### !!!!!!!!!!!!!!  Livrable: 27 février 13h00 !!!!!!!!!!!!!!!!!!!
 Plan de validation fonctionnelle (ébauche)
 
+### mardi 24 février:
+Objectifs: 
+* 
+
+Résultats: 
+* 
+
+### mardi 17 février:
+Objectifs: 
+* 
+
+Résultats: 
+* 
 
 ### !!!!!!!!!!!!!!  Livrable: 9 février 8h00 !!!!!!!!!!!!!!!!!!!
 Compte rendu de la réunion avec les encadrants
+
+### mardi 3 février:
+Objectifs: 
+* 
+
+Résultats: 
+* 
 
 ### !!!!!!!!!!!!!!  Livrable: 2 février 8h00 !!!!!!!!!!!!!!!!!!!
 Compte rendu de la réunion de lancement
