@@ -1,4 +1,4 @@
-### Livrable: 2 février 8h00
+### <span style="color:#fb4141">Livrable: 2 février 8h00</span>
 Compte rendu réunion de lancement
 
 ### mardi 27 janvier:
