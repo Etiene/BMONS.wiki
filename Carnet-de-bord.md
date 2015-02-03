@@ -44,8 +44,8 @@ Objectifs:
 Résultats: 
 * 
 
-### !!!!!!!!!!!!!!  Livrable: 9 février 8h00 !!!!!!!!!!!!!!!!!!!
-Compte rendu de la réunion avec les encadrants
+### Livrable: 9 février 8h00
+Compte rendu de la réunion avec les encadrants => rendu
 
 ### mardi 3 février après midi:
 Objectifs: 
@@ -56,7 +56,7 @@ Objectifs:
 * enregistrer le relevé des mesures de la ruche
 
 Résultats: 
-* 
+* Rapport rendu
 * 
 * 
 *  
