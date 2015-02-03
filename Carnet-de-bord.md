@@ -61,8 +61,8 @@ Objectifs:
 Résultats: 
 * 
 
-### !!!!!!!!!!!!!!  Livrable: 2 février 8h00 !!!!!!!!!!!!!!!!!!!
-Compte rendu de la réunion de lancement
+### Livrable: 2 février 8h00
+Compte rendu de la réunion de lancement => rendu
 
 
 ### mardi 27 janvier:
