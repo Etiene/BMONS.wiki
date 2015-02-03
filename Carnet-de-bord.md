@@ -53,6 +53,7 @@ Objectifs:
 * Prise en main des capteurs
 * Finir UML
 * Explication de la machine virtuelle+script
+* enregistrer le relevé des mesures de la ruche
 
 Résultats: 
 * 
