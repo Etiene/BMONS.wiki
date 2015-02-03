@@ -56,9 +56,14 @@ Résultats:
 
 ### mardi 3 février matin:
 Objectifs: 
-* 
+* Finir le rapport de réunion encadrant
+* Finir le modèle de données
+* Acheter du bois
+* Prise en main des capteurs
 
 Résultats: 
+* 
+* 
 * 
 
 ### Livrable: 2 février 8h00
