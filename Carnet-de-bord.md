@@ -49,10 +49,16 @@ Compte rendu de la réunion avec les encadrants
 
 ### mardi 3 février après midi:
 Objectifs: 
-* 
+* Poster le rapport
+* Prise en main des capteurs
+* Finir UML
+* Explication de la machine virtuelle+script
 
 Résultats: 
 * 
+* 
+* 
+*  
 
 ### mardi 3 février matin:
 Objectifs: 
@@ -62,9 +68,10 @@ Objectifs:
 * Prise en main des capteurs
 
 Résultats: 
-* 
-* 
-* 
+* fini à poster
+* diagramme de classe Ok, a transformer
+* non
+* non
 
 ### Livrable: 2 février 8h00
 Compte rendu de la réunion de lancement => rendu
