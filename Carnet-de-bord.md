@@ -57,6 +57,9 @@ Résultats:
 ### !!!!!!!!!!!!!!  Livrable: 27 février 13h00 !!!!!!!!!!!!!!!!!!!
 Plan de validation fonctionnelle (ébauche)
 
+### !!!! jeudi 26 février 16h30: !!!!
+Rendez-vous avec Singhoff
+
 ### mardi 24 février après midi:
 Objectifs: 
 * 
