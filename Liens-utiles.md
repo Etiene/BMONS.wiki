@@ -29,6 +29,6 @@
 
 ## Son
 * [apidictor](http://www.beesource.com/build-it-yourself/apidictor/)
-* [sparkfun Montage capteur de son]
+* Sparkfun Montage capteur de son
 [Modèle complet] (https://www.sparkfun.com/products/9964) 
 [Montage passe-bande] (http://www.ti.com/lit/ds/symlink/opa344.pdf) 
