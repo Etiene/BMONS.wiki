@@ -83,10 +83,14 @@ Résultats:
 
 ### mardi 17 février matin:
 Objectifs: 
-* 
+* prise en main de la machine virtuelle
+* plan de validation fonctionnelle
+* modèle de données
 
 Résultats: 
-* 
+* installation presque terminée (problème de volume)
+* trame commencée
+* dernières modifications
 
 ### Livrable: 9 février 8h00
 Compte rendu de la réunion avec les encadrants => rendu
