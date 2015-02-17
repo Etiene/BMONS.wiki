@@ -76,9 +76,13 @@ Résultats:
 
 ### mardi 17 février après midi:
 Objectifs: 
+* plan de validation fonctionnelle
+* prise en main de la machine virtuelle
 * 
 
 Résultats: 
+* 
+* 
 * 
 
 ### mardi 17 février matin:
