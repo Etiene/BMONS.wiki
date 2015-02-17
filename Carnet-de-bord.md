@@ -78,7 +78,8 @@ Résultats:
 Objectifs: 
 * plan de validation fonctionnelle
 * prise en main de la machine virtuelle
-* 
+* creer le modèle / base de données
+* prise en main des capteurs (temperature, son, tilt) 
 
 Résultats: 
 * 
