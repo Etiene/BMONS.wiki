@@ -12,7 +12,47 @@ Compte rendu de la 3ème réunion avec les encadrants
 
 ### !!!!!!!!!!!!!!  Livrable: 27 mars 13h00 !!!!!!!!!!!!!!!!!!!
 Compte rendu de la 2ème réunion avec les encadrants
+### mardi 24 mars après midi:
+Objectifs: 
+* 
 
+Résultats: 
+* 
+
+### mardi 24 mars matin :
+Objectifs: 
+* TD Gestion de Projet
+
+Résultats: 
+* 
+
+### mardi 10 mars après midi:
+Objectifs: 
+* 
+
+Résultats: 
+* 
+
+### mardi 10 mars matin :
+Objectifs: 
+* 
+
+Résultats: 
+* 
+
+### mardi 3 mars après midi:
+Objectifs: 
+* 
+
+Résultats: 
+* 
+
+### mardi 3 mars matin :
+Objectifs: 
+* 
+
+Résultats: 
+* 
 ### !!!!!!!!!!!!!!  Livrable: 27 février 13h00 !!!!!!!!!!!!!!!!!!!
 Plan de validation fonctionnelle (ébauche)
 
