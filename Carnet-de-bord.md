@@ -102,7 +102,7 @@ Objectifs:
 Résultats: 
 * Rapport rendu
 * 
-* 
+* MCD, MLD, diagramme de classe fini (à discuté)
 * Repoussée
 * mesures enregistrées et cadre creer sous catia
 
