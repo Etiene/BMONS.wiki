@@ -83,7 +83,8 @@ Objectifs:
 
 Résultats: 
 * 
-* 
+* installation de la machine virtuelle
+* modeles basiques de la base de données
 * 
 
 ### mardi 17 février matin:
