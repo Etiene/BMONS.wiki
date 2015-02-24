@@ -70,7 +70,10 @@ Objectifs:
 
 
 Résultats: 
+* Plan bien avancé (assez pour une ébauche?)
+* 
 * Script pour backup de la base de donées et cron job pour l'executer chaque 3 heures (testé)
+* 
 
 ### mardi 24 février matin :
 Objectifs: 
@@ -78,7 +81,8 @@ Objectifs:
 * Prévoir réunion Singhoff
 
 Résultats: 
-* 
+* /
+* fichier .doc "ordre du jour"
 
 ### mardi 17 février après midi:
 Objectifs: 
