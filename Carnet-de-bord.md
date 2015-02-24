@@ -70,7 +70,7 @@ Objectifs:
 
 
 Résultats: 
-* 
+* Script pour backup de la base de donées et cron job pour l'executer chaque 3 heures (testé)
 
 ### mardi 24 février matin :
 Objectifs: 
