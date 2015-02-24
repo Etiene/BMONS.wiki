@@ -62,14 +62,20 @@ Rendez-vous avec Singhoff
 
 ### mardi 24 février après midi:
 Objectifs: 
-* Cours gestion de projet
+
+* Plan de validation fonctionnelle
+* Matériel (dernière commande) (SIM)
+* Code (+test de ce qui est déjà fait)
+* Test capteurs
+
 
 Résultats: 
 * 
 
 ### mardi 24 février matin :
 Objectifs: 
-* 
+* Cours gestion de projet
+* Prévoir réunion Singhoff
 
 Résultats: 
 * 
