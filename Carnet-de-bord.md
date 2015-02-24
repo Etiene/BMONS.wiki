@@ -62,7 +62,7 @@ Rendez-vous avec Singhoff
 
 ### mardi 24 février après midi:
 Objectifs: 
-* 
+* Cours gestion de projet
 
 Résultats: 
 * 
