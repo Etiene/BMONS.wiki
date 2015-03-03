@@ -48,7 +48,7 @@ Objectifs:
 * Etalonnage capteur pression
 
 Résultats: 
-* 4 pièces "travaillées" réalisées
+* 4 pièces "travaillées" réalisées (sauf capteurs manquant)+ 2 de fermeture
 * 
 * 
 * 
