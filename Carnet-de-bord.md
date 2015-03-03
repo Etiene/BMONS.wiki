@@ -50,17 +50,22 @@ Résultats:
 ### mardi 3 mars matin :
 Objectifs: 
 
-* Cadre à l'imprimante 3D (vérifier si c'est faisable)
-* 
+* Cadre à l'imprimante 3D :faisablilité
+* Cadre: modèle CATIA
+* Communication Arduino Serveur
+* Stockage du son
+* Etalonnage capteur pression
+* modèle de données: mode hiver/été
+
 
 Résultats: 
 *  
 
-### !!!!!!!!!!!!!!  Livrable: 27 février 13h00 !!!!!!!!!!!!!!!!!!!
-Plan de validation fonctionnelle (ébauche)
+###   Livrable: 27 février 13h00
+Plan de validation fonctionnelle => rendu
 
-### !!!! jeudi 26 février 16h30: !!!!
-Rendez-vous avec Singhoff
+###  jeudi 26 février 16h30: 
+Rendez-vous avec Singhoff => Ok
 
 ### mardi 24 février après midi:
 Objectifs: 
