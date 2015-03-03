@@ -49,7 +49,8 @@ Résultats:
 
 ### mardi 3 mars matin :
 Objectifs: 
-* 
+* cadre à l'imprimante 3D (vérifier si c'est faisable)
+*
 
 Résultats: 
 *  
