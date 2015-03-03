@@ -42,9 +42,15 @@ Résultats:
 
 ### mardi 3 mars après midi:
 Objectifs: 
-* 
+* Cadre: modèle CATIA
+* Communication Arduino Serveur
+* Stockage du son
+* Etalonnage capteur pression
 
 Résultats: 
+* 4 pièces "travaillées" réalisées
+* 
+* 
 * 
 
 ### mardi 3 mars matin :
@@ -59,7 +65,11 @@ Objectifs:
 
 
 Résultats: 
-*  
+* Ok mais dimensions limitées (2x4 pièces) 
+* Commencé
+* 
+* 
+* 
 * modèle de données actualisé
 
 ###   Livrable: 27 février 13h00
