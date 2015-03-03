@@ -60,6 +60,7 @@ Objectifs:
 
 Résultats: 
 *  
+* modèle de données actualisé
 
 ###   Livrable: 27 février 13h00
 Plan de validation fonctionnelle => rendu
