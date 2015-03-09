@@ -34,4 +34,4 @@
 * Sparkfun Montage capteur de son
 [Modèle complet] (https://www.sparkfun.com/products/9964) 
 [Montage passe-bande] (http://www.ti.com/lit/ds/symlink/opa344.pdf) 
-[test du cpateur du son avec l'interface (opensource)](http://www.mon-club-elec.fr/pmwiki_mon_club_elec/pmwiki.php?n=MAIN.MATERIELCapteurAnalogiqueSonDFRobotFiche)
+*[test du cpateur du son avec l'interface (opensource)](http://www.mon-club-elec.fr/pmwiki_mon_club_elec/pmwiki.php?n=MAIN.MATERIELCapteurAnalogiqueSonDFRobotFiche)
