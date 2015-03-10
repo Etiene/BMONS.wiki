@@ -35,7 +35,9 @@ Résultats:
 
 ### mardi 10 mars matin :
 Objectifs: 
-* 
+* Retour de l'impression d'une pièce du cadre 
+* Etalonnage capteur de pression
+* prise en main code et avancement
 
 Résultats: 
 * 
