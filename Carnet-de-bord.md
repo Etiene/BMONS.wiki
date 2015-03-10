@@ -49,9 +49,9 @@ Objectifs:
 
 Résultats: 
 * 4 pièces "travaillées" réalisées (sauf capteurs manquant)+ 2 de fermeture
-* 
-* 
-* 
+* manque le shield GSM (commander)
+* déja testé, stocké les données sur le SD_Card
+* à faire
 
 ### mardi 3 mars matin :
 Objectifs: 
@@ -67,9 +67,9 @@ Objectifs:
 Résultats: 
 * Ok mais dimensions limitées (2x4 pièces) 
 * Commencé
-* 
-* 
-* 
+* manque le shield
+* à faire
+* à faire
 * modèle de données actualisé
 
 ###   Livrable: 27 février 13h00
