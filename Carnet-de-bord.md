@@ -28,19 +28,22 @@ Résultats:
 
 ### mardi 10 mars après midi:
 Objectifs: 
-* 
+* Ajouter un layout pour le dashboard au site
+* Ajouter l'edition de profil su site
 
 Résultats: 
-* 
+* Layout du dashboard
+* Edition du profil
 
 ### mardi 10 mars matin :
 Objectifs: 
 * Retour de l'impression d'une pièce du cadre 
 * Etalonnage capteur de pression
 * prise en main code et avancement
+* Ajouter un layout au site
 
 Résultats: 
-* 
+* Layout ajouté au site
 
 ### mardi 3 mars après midi:
 Objectifs: 
