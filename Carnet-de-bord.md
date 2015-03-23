@@ -22,7 +22,7 @@ Résultats:
 ### mardi 24 mars matin :
 Objectifs: 
 * TD Gestion de Projet
-* tester ror avec (rake test)
+* tester ror avec (rake test) et ajouter "gem 'minitest-reporters', '1.0.5' "
 
 Résultats: 
 * 
