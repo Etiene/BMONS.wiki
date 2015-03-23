@@ -1,6 +1,6 @@
 ## Ruby on rails tutorial
 * [Installer et le permier pas de ruby on rails ](http://guides.rubyonrails.org/getting_started.html)
-* [1 H pour ruby on rails (Enough time) ](http://railsforzombies.org)
+* [validates of ror ](http://guides.rubyonrails.org/active_record_validations.html)
 
 ## Les diagrammes UML
 * [tuto sur les differents types](http://www.sparxsystems.com/resources/uml2_tutorial/)
