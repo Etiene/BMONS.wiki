@@ -22,6 +22,7 @@ Résultats:
 ### mardi 24 mars matin :
 Objectifs: 
 * TD Gestion de Projet
+* tester ror avec (rake test)
 
 Résultats: 
 * 
