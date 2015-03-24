@@ -57,7 +57,11 @@ Objectifs:
 * tester ror avec "bundle exec rake test"
 
 Résultats: 
-* 
+* OK
+* Fait à relire
+* modèle CATIA a modifier
+* mail envoyé attente réponse
+* orange=>non, trouver autre
 * 
 
 ### mardi 24 mars matin :
