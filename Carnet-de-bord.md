@@ -62,7 +62,8 @@ Résultats:
 * modèle CATIA a modifier
 * mail envoyé, pas de plateforme 3G à l'ENSTA (commande en attente de réponse
 * orange=>non, trouver autre
-* 
+* test pas réussi
+`bundle exec rake test` retourner une error `PG::InsufficientPrivilege: ERROR:  must be owner of database bmons_test`
 
 ### mardi 24 mars matin :
 Objectifs: 
