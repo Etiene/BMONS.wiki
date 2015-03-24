@@ -54,7 +54,7 @@ Objectifs:
 * Commande cadre (=> matériel ?)
 * carte 3G
 * relance carte SIM
-* tester
+* tester ror avec "bundle exec rake test"
 
 Résultats: 
 * 
