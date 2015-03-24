@@ -10,6 +10,42 @@ Plan de validation fonctionnelle
 ### !!!!!!!!!!!!!!  Livrable: 30 avril 13h00 !!!!!!!!!!!!!!!!!!!
 Compte rendu de la 3ème réunion avec les encadrants
 
+### mardi 7 avril après midi:
+Objectifs: 
+* Réunion avancement à 15h Club robotique (étudiants Poitier)
+* 
+
+Résultats: 
+* 
+* 
+
+### mardi 7 avril matin:
+Objectifs: 
+* Réunion avancement à 15h Club robotique (étudiants Poitier)
+* 
+
+Résultats: 
+* 
+* 
+
+### mardi 31 mars après midi:
+Objectifs: 
+* Réunion avancement à 15h Club robotique (étudiants Poitier)
+* 
+
+Résultats: 
+* 
+* 
+
+### mardi 31 mars matin:
+Objectifs: 
+* Réunion avancement à 15h Club robotique (étudiants Poitier)
+* 
+
+Résultats: 
+* 
+* 
+
 ### !!!!!!!!!!!!!!  Livrable: 27 mars 13h00 !!!!!!!!!!!!!!!!!!!
 Compte rendu de la 2ème réunion avec les encadrants
 ### mardi 24 mars après midi:
