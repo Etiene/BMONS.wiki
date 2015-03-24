@@ -14,9 +14,11 @@ Compte rendu de la 3ème réunion avec les encadrants
 Compte rendu de la 2ème réunion avec les encadrants
 ### mardi 24 mars après midi:
 Objectifs: 
+* Réunion avancement à 15h Club robotique (étudiants Poitier)
 * 
 
 Résultats: 
+* 
 * 
 
 ### mardi 24 mars matin :
