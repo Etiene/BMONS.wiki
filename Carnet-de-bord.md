@@ -50,7 +50,11 @@ Compte rendu de la 2ème réunion avec les encadrants
 ### mardi 24 mars après midi:
 Objectifs: 
 * Réunion avancement à 15h Club robotique (étudiants Poitier)
-* 
+* Ecrire rapport
+* Commande cadre (=> matériel ?)
+* carte 3G
+* relance carte SIM
+
 
 Résultats: 
 * 
@@ -63,9 +67,9 @@ Objectifs:
 * relancer Maxime B. pour la fabrication du cadre (matériau ?)
 
 Résultats: 
-* 
-* 
-* 
+* Ok
+* ---
+* Problème de compréhension
 
 ### mardi 10 mars après midi:
 Objectifs: 
