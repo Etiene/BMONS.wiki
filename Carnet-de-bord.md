@@ -25,8 +25,11 @@ Résultats:
 Objectifs: 
 * TD Gestion de Projet
 * tester ror avec (rake test) et ajouter "gem 'minitest-reporters', '1.0.5' "
+* relancer Maxime B. pour la fabrication du cadre (matériau ?)
 
 Résultats: 
+* 
+* 
 * 
 
 ### mardi 10 mars après midi:
