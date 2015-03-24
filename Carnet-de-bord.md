@@ -31,10 +31,12 @@ Résultats:
 Objectifs: 
 * Ajouter un layout pour le dashboard au site
 * Ajouter l'edition de profil su site
+* etalonnage capteurs de pression
 
 Résultats: 
 * Layout du dashboard
 * Edition du profil
+* equation Ok
 
 ### mardi 10 mars matin :
 Objectifs: 
