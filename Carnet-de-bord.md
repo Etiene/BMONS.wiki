@@ -60,7 +60,7 @@ Résultats:
 * OK
 * Fait à relire
 * modèle CATIA a modifier
-* mail envoyé attente réponse
+* mail envoyé, pas de plateforme 3G à l'ENSTA (commande en attente de réponse
 * orange=>non, trouver autre
 * 
 
