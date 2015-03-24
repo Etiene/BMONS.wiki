@@ -54,7 +54,7 @@ Objectifs:
 * Commande cadre (=> matériel ?)
 * carte 3G
 * relance carte SIM
-
+* tester
 
 Résultats: 
 * 
@@ -68,7 +68,7 @@ Objectifs:
 
 Résultats: 
 * Ok
-* ---
+* test fail, gem 'minitest-reporters', '1.0.5'(ok)
 * Problème de compréhension
 
 ### mardi 10 mars après midi:
