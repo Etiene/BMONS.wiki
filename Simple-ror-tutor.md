@@ -9,3 +9,8 @@ M:model V:view C:controller
 
 
   `$ rails destroy  controller StaticPages home help`
+* test integration (https://www.railstutorial.org/book/filling_in_the_layout#sec-layout_link_tests)
+
+  `$ rails generate integration_test site_layout`
+
+  `$ bundle exec rake test:integration`
