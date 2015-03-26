@@ -63,7 +63,7 @@ Résultats:
 * mail envoyé, pas de plateforme 3G à l'ENSTA (commande en attente de réponse
 * orange=>non, trouver autre
 * _test pas réussi_ **(trouver la solution, avant de commencer tester, lancer DB (localhost, password))**
-_`bundle exec rake test` retourner une error `PG::InsufficientPrivilege: ERROR:  must be owner of database bmons_test`_
+`bundle exec rake test` retourner une error `PG::InsufficientPrivilege: ERROR:  must be owner of database bmons_test`
 
 ### mardi 24 mars matin :
 Objectifs: 
