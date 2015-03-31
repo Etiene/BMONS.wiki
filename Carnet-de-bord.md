@@ -44,7 +44,7 @@ Objectifs:
 * répondre à l'offre M2M de bouygue
 * 
 
-Résultats: 
+Résultats:
 *
 * 
 
