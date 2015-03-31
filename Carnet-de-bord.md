@@ -34,7 +34,7 @@ Objectifs:
 
 Résultats: 
 * ajouter header et footer, problème de la position de footer (position absolu ou pas)
-  custom.css.scss(footer à modifier)
+ ` custom.css.scss(footer à modifier)`
 * 
 
 ### mardi 31 mars matin:
