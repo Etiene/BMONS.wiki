@@ -29,11 +29,12 @@ Résultats:
 
 ### mardi 31 mars après midi:
 Objectifs: 
-* 
+* Modifier le layout pour la partie serveur et ajouter footer
 * 
 
 Résultats: 
-* 
+* ajouter header et footer, problème de la position de footer (position absolu ou pas)
+  custom.css.scss(footer à modifier)
 * 
 
 ### mardi 31 mars matin:
