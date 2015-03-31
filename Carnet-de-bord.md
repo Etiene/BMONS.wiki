@@ -41,10 +41,11 @@ Objectifs:
 * Récupérer matériel
 * Fabrication cadre
 * test capteur température
+* répondre à l'offre M2M de bouygue
 * 
 
 Résultats: 
-* 
+*
 * 
 
 ### Livrable: 27 mars 13h00
