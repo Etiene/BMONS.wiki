@@ -38,15 +38,18 @@ Résultats:
 
 ### mardi 31 mars matin:
 Objectifs: 
-* 
+* Récupérer matériel
+* Fabrication cadre
+* test capteur température
 * 
 
 Résultats: 
 * 
 * 
 
-### !!!!!!!!!!!!!!  Livrable: 27 mars 13h00 !!!!!!!!!!!!!!!!!!!
+### Livrable: 27 mars 13h00
 Compte rendu de la 2ème réunion avec les encadrants
+
 ### mardi 24 mars après midi:
 Objectifs: 
 * Réunion avancement à 15h Club robotique (étudiants Poitier)
