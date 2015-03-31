@@ -42,11 +42,14 @@ Objectifs:
 * Fabrication cadre
 * test capteur température
 * répondre à l'offre M2M de bouygue
-* 
+
 
 Résultats:
 * planches de bois récupérées 
+* modele CATIA v3 OK
 * 
+* 
+
 
 ### Livrable: 27 mars 13h00
 Compte rendu de la 2ème réunion avec les encadrants
