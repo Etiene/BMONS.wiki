@@ -45,7 +45,7 @@ Objectifs:
 * 
 
 Résultats:
-*
+* planches de bois récupérées 
 * 
 
 ### Livrable: 27 mars 13h00
