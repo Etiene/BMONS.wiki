@@ -13,7 +13,11 @@ Compte rendu de la 3ème réunion avec les encadrants
 ### mardi 7 avril après midi:
 Objectifs: 
 * étanchéité de la boite à faire.
-* 
+* enregistreur pour ruche (Reynet)
+* matériel => thomas
+* son (détection fréquence, librairies arduino)
+* usinage cadre
+* tilt (circuit)
 
 Résultats: 
 * 
