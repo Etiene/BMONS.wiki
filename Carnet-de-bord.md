@@ -21,7 +21,7 @@ Résultats:
 ### mardi 7 avril matin:
 Objectifs: 
 
-* 
+* Auto-évaluation de groupe à 10h45
 
 Résultats: 
 * 
