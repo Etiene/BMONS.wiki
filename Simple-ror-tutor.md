@@ -14,3 +14,5 @@ M:model V:view C:controller
   `$ rails generate integration_test site_layout`
 
   `$ bundle exec rake test:integration`
+* In order to reset your database
+  `bundle exec rake db:migrate:reset`
