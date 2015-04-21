@@ -18,7 +18,7 @@ Objectifs:
 
 Résultats: 
 * probleme de AT commande (à faire)
-* 
+* le server peut recevoir des données et répondre avec les informations de la ruche
 
 
 ### mardi 21 avril matin:
@@ -34,7 +34,7 @@ Objectifs:
 
 Résultats: 
 * Tests de performance décrits
-* 
+* entités ajustés
 * 
 * Pas de Carte SIM, testé avec shield Ethernet, Serveur(réussi)
 
