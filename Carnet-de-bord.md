@@ -10,6 +10,31 @@ Plan de validation fonctionnelle
 ### !!!!!!!!!!!!!!  Livrable: 30 avril 13h00 !!!!!!!!!!!!!!!!!!!
 Compte rendu de la 3ème réunion avec les encadrants
 
+### mardi 21 avril après midi:
+Objectifs: 
+
+* 
+* 
+
+Résultats: 
+* 
+* 
+
+
+### mardi 21 avril matin:
+Objectifs: 
+
+* avancer plan de validation fonctionnelle
+* usinage cadre
+* test poids
+* shiled 3G
+* ranger les entités 
+* communication serveur
+* son
+
+Résultats: 
+* 
+* 
 ### mardi 7 avril après midi:
 Objectifs: 
 * étanchéité de la boite à faire.
@@ -20,9 +45,13 @@ Objectifs:
 * tilt (circuit)
 
 Résultats: 
-* 
-* 
-
+* fait
+* a voir
+* fait
+* enregistrement ok, traitement à voir
+* en attente
+* nouveau non, => placer l'ancien 
+ 
 ### mardi 7 avril matin:
 Objectifs: 
 
