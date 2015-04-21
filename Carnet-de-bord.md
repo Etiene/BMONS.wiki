@@ -35,6 +35,8 @@ Objectifs:
 Résultats: 
 * 
 *  
+*
+* Pas de Carte SIM, testé avec shield Ethernet, Serveur(réussi)
 
 ### mardi 7 avril après midi:
 Objectifs: 
