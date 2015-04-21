@@ -13,6 +13,7 @@
 ## arduino
 * [tuto open classroom](http://fr.openclassrooms.com/sciences/cours/arduino-pour-bien-commencer-en-electronique-et-en-programmation)
 * [tuto arduino connect to Internet by using sim](http://arduino.cc/en/Guide/ArduinoGSMShield)
+* [communication arduino](http://www.arduino.cc/en/Tutorial/BarometricPressureWebServer)
 
 ## abeilles
 * [liste publique de profils en twitter sur les abeilles](https://twitter.com/etiene_d/lists/abeilles-bees-bmons)
