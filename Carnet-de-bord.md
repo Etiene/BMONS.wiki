@@ -27,7 +27,7 @@ Objectifs:
 * avancer plan de validation fonctionnelle
 * usinage cadre
 * test poids
-* shiled 3G
+* shield 3G
 * ranger les entités 
 * communication serveur
 * son
