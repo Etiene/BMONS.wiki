@@ -15,6 +15,7 @@
 * [tuto arduino connect to Internet by using sim](http://arduino.cc/en/Guide/ArduinoGSMShield)
 * [communication arduino serveur](http://www.arduino.cc/en/Tutorial/BarometricPressureWebServer)
 * [communication arduino client](http://www.arduino.cc/en/Tutorial/WebClient)
+* [Projet communication shield 3G/GSM](http://www.cooking-hacks.com/documentation/tutorials/arduino-3g-gprs-gsm-gps#step15)
 
 ## abeilles
 * [liste publique de profils en twitter sur les abeilles](https://twitter.com/etiene_d/lists/abeilles-bees-bmons)
