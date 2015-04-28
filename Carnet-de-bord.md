@@ -1,16 +1,52 @@
+### mardi 26 mai après midi:
+Objectifs: 
+
+* 
+* 
+
+Résultats: 
+* 
+* 
+
 ### !!!!!!!!!!!!!!  Livrable: 26 mai 13h00 !!!!!!!!!!!!!!!!!!!
 Mahara + Poster
+
+### mardi 26 mai matin:
+Objectifs: 
+
+* 
+* 
+
+
+Résultats: 
+* 
+* 
+
+### mardi 22 mai après midi:
+Objectifs: 
+
+* 
+* 
+
+Résultats: 
+* 
+* 
 
 ### !!!!!!!!!!!!!!  Livrable: 22 mai 13h00 !!!!!!!!!!!!!!!!!!!
 Rapport final
 
-### !!!!!!!!!!!!!!  Livrable: 7 mai 13h00 !!!!!!!!!!!!!!!!!!!
-Plan de validation fonctionnelle
+### mardi 22 mai matin:
+Objectifs: 
 
-### !!!!!!!!!!!!!!  Livrable: 30 avril 13h00 !!!!!!!!!!!!!!!!!!!
-Compte rendu de la 3ème réunion avec les encadrants
+* 
+* 
 
-### mardi 21 avril après midi:
+
+Résultats: 
+* 
+* 
+
+### mardi 19 mai après midi:
 Objectifs: 
 
 * 
@@ -21,7 +57,81 @@ Résultats:
 * 
 
 
-### mardi 21 avril matin:
+### mardi 19 mai matin:
+Objectifs: 
+
+* 
+* 
+
+
+Résultats: 
+* 
+* 
+
+
+### mardi 12 mai après midi:
+Objectifs: 
+
+* 
+* 
+
+Résultats: 
+* 
+* 
+
+
+### mardi 12 mai matin:
+Objectifs: 
+
+* 
+* 
+
+
+Résultats: 
+* 
+* 
+
+### !!!!!!!!!!!!!!  Livrable: 7 mai 13h00 !!!!!!!!!!!!!!!!!!!
+Plan de validation fonctionnelle
+
+### mardi 5 mai après midi:
+Objectifs: 
+
+* 
+* 
+
+Résultats: 
+* 
+* 
+
+
+### mardi 5 mai matin:
+Objectifs: 
+
+* 
+* 
+
+
+Résultats: 
+* 
+* 
+
+
+### !!!!!!!!!!!!!!  Livrable: 30 avril 13h00 !!!!!!!!!!!!!!!!!!!
+Compte rendu de la 3ème réunion avec les encadrants
+
+### mardi 28 avril après midi:
+Objectifs: 
+
+* 
+* 
+
+Résultats: 
+* 
+* 
+
+
+### mardi 28 avril matin:
 Objectifs: 
 
 * 
