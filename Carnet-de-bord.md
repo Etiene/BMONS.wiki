@@ -123,7 +123,7 @@ Compte rendu de la 3ème réunion avec les encadrants
 ### mardi 28 avril après midi:
 Objectifs: 
 
-* 
+* Tests unitaires pour le modéle d'usuaire
 * 
 
 Résultats: 
@@ -139,7 +139,7 @@ Objectifs:
 
 
 Résultats: 
-* 
+* Page admin qui permet gérer les usuaires
 * 
 
 
