@@ -134,7 +134,7 @@ Résultats:
 ### mardi 28 avril matin:
 Objectifs: 
 
-* 
+* Faire une page admin dans le systeme
 * 
 
 
