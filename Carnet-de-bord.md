@@ -13,6 +13,29 @@ Compte rendu de la 3ème réunion avec les encadrants
 ### mardi 21 avril après midi:
 Objectifs: 
 
+* 
+* 
+
+Résultats: 
+* 
+* 
+
+
+### mardi 21 avril matin:
+Objectifs: 
+
+* 
+* 
+
+
+Résultats: 
+* 
+* 
+
+
+### mardi 21 avril après midi:
+Objectifs: 
+
 * Tester communication entre arduino et serveur
 * 
 
