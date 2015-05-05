@@ -19,6 +19,7 @@
 * [AT Comand] (https://www.sparkfun.com/datasheets/Cellular%20Modules/AT_Commands_Reference_Guide_r0.pdf)
 * [AT Commands Cooking Hacks] (http://www.cooking-hacks.com/skin/frontend/default/cooking/pdf/SIM5218_AT_command_manual.pdf)
 * [AT Commands Cooking Hacks sms] (http://www.cooking-hacks.com/documentation/tutorials/arduino-3g-gprs-gsm-gps#step14)
+* [Code Ethernet Shield] (http://www.arduino.cc/en/Tutorial/WebClientRepeating)
 
 ## abeilles
 * [liste publique de profils en twitter sur les abeilles](https://twitter.com/etiene_d/lists/abeilles-bees-bmons)
