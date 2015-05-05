@@ -20,6 +20,8 @@
 * [AT Commands Cooking Hacks] (http://www.cooking-hacks.com/skin/frontend/default/cooking/pdf/SIM5218_AT_command_manual.pdf)
 * [AT Commands Cooking Hacks sms] (http://www.cooking-hacks.com/documentation/tutorials/arduino-3g-gprs-gsm-gps#step14)
 * [Code Ethernet Shield] (http://www.arduino.cc/en/Tutorial/WebClientRepeating)
+* [Simcom WCDMA Module EVB] (http://high-cloud.en.alibaba.com/product/473452407-209832807/SIMCOM_WCDMA_SIM5215_EVB_kit.html)
+* [Simcom WCDMA Module EVB Détails] (http://fr.aliexpress.com/store/product/Development-board-for-SIM5320-WCDMA-module-SIMCOM-original/231223_1320583115.html)
 
 ## abeilles
 * [liste publique de profils en twitter sur les abeilles](https://twitter.com/etiene_d/lists/abeilles-bees-bmons)
