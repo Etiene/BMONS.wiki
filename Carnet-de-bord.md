@@ -53,13 +53,16 @@ Résultats:
 ### mardi 12 mai après midi:
 Objectifs: 
 
-* 
-* 
+* cadre
+* rapport
+* communication
+* intégration tableau de bord serveur
 
 Résultats: 
 * 
 * 
-
+* 
+* 
 
 ### mardi 12 mai matin:
 Objectifs: 
@@ -69,8 +72,9 @@ Objectifs:
 * communication
 
 Résultats: 
-* 
-* 
+* commencé
+* partie 1, 2 et 3
+* sms ok
 
 ### Livrable: 7 mai 13h00 
 rendu
