@@ -22,29 +22,10 @@ Résultats:
 * 
 * 
 
-### mardi 22 mai après midi:
-Objectifs: 
-
-* 
-* 
-
-Résultats: 
-* 
-* 
 
 ### !!!!!!!!!!!!!!  Livrable: 22 mai 13h00 !!!!!!!!!!!!!!!!!!!
 Rapport final
 
-### mardi 22 mai matin:
-Objectifs: 
-
-* 
-* 
-
-
-Résultats: 
-* 
-* 
 
 ### mardi 19 mai après midi:
 Objectifs: 
@@ -83,16 +64,16 @@ Résultats:
 ### mardi 12 mai matin:
 Objectifs: 
 
-* 
-* 
-
+* cadre
+* rapport
+* communication
 
 Résultats: 
 * 
 * 
 
-### !!!!!!!!!!!!!!  Livrable: 7 mai 13h00 !!!!!!!!!!!!!!!!!!!
-Plan de validation fonctionnelle
+### Livrable: 7 mai 13h00 
+rendu
 
 ### mardi 5 mai après midi:
 Objectifs: 
@@ -117,8 +98,8 @@ Résultats:
 * 
 
 
-### !!!!!!!!!!!!!!  Livrable: 30 avril 13h00 !!!!!!!!!!!!!!!!!!!
-Compte rendu de la 3ème réunion avec les encadrants
+###  Livrable: 30 avril 13h00
+rendu
 
 ### mardi 28 avril après midi:
 Objectifs: 
