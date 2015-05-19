@@ -1,8 +1,9 @@
 ### mardi 26 mai après midi:
 Objectifs: 
 
-* 
-* 
+* récupérer poster
+* préparation oral
+* inventaire matos démonstration
 
 Résultats: 
 * 
@@ -14,8 +15,9 @@ Mahara + Poster
 ### mardi 26 mai matin:
 Objectifs: 
 
-* 
-* 
+* Finir Mahara
+* pré-démonstration
+* Verification serveur
 
 
 Résultats: 
@@ -30,8 +32,11 @@ Rapport final
 ### mardi 19 mai après midi:
 Objectifs: 
 
-* 
-* 
+* test cadre
+* test communication
+* serveur (plusieurs ruches, alerte et pb test unitaire)
+* poster
+* rapport
 
 Résultats: 
 * 
@@ -41,11 +46,21 @@ Résultats:
 ### mardi 19 mai matin:
 Objectifs: 
 
-* 
-* 
+* finaliser cadre
+* rapport communication [Nicolas]
+* rapport serveur [Etiene]
+* rapport (autre) [Alice]
+* serveur (plusieurs ruches, alerte et pb test unitaire)
+* poster / mahara
+* finaliser relevé du son
 
 
 Résultats: 
+* 
+* 
+* 
+* 
+* 
 * 
 * 
 
