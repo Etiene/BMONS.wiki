@@ -39,9 +39,12 @@ Objectifs:
 * rapport
 
 Résultats: 
-* 
-* 
 
+* cadre pas terminé 
+* 
+* 
+* 
+* 
 
 ### mardi 19 mai matin:
 Objectifs: 
@@ -56,10 +59,10 @@ Objectifs:
 
 
 Résultats: 
-* 
-* 
-* 
-* 
+* a terminer
+* neant
+* neant
+* partie organisation / GANTT reel
 * 
 * 
 * 
